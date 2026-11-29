@@ -1,6 +1,5 @@
-# Dohoro Task Desk — QA Automation
 
-Simple Python + Playwright + Pytest automation suite for **Dohoro Task Desk**, kept strictly inside `qa/automation/`.
+Simple Python + Playwright + Pytest automation kept strictly inside `qa/automation/`.
 
 ## Project Structure
 
@@ -21,12 +20,6 @@ qa/automation/
 └── README.md
 ```
 
-## Prerequisites
-
-- Python 3.10+
-- Backend running on `http://127.0.0.1:3001` (`qa/backend`, with `MAILPIT_SETUP=false` for local OTP or Mailpit running on `http://127.0.0.1:8025`)
-- Frontend running on `http://127.0.0.1:5173` (`qa/frontend`)
-- Fresh backend database before running (`npm run db:reset && npm run db:setup` in `qa/backend`) so the first test user gets the `ADMIN` role
 
 ## Setup
 
@@ -39,13 +32,7 @@ playwright install chromium
 copy .env.example .env          # macOS/Linux: cp .env.example .env
 ```
 
-### Environment Variables (`.env`)
 
-| Variable | Default | Purpose |
-|---|---|---|
-| `BASE_URL` | `http://127.0.0.1:5173` | Frontend URL |
-| `API_URL` | `http://127.0.0.1:3001/api` | Backend REST API URL |
-| `MAILPIT_URL` | `http://127.0.0.1:8025/api/v1` | Mailpit HTTP API (used when `MAILPIT_SETUP=true`) |
 
 ## Running Tests
 
